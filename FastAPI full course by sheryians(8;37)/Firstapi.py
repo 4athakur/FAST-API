@@ -7,6 +7,7 @@ app = FastAPI()
 @app.get("/")
 def read_root():
     return {"message": "Hello, FastAPI!"}
+    
 
 
 if __name__ == "__main__":
